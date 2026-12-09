@@ -86,7 +86,7 @@ flowchart TD
 
 ## 🧠 Obstacles Conquered & Key Realizations
 
-Building this project was not just about writing code; it was about debugging the tutorial's flaws and understanding the boundaries of local vs. cloud AI.
+Building this project was not just about writing code; it was about overcoming implementation flaws and understanding the boundaries of local vs. cloud AI.
 
 
 ### 1. The Invisible Gatekeeper (Privacy Paradox)
